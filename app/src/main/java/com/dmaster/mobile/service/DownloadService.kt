@@ -143,11 +143,11 @@ class DownloadService : Service() {
                         }
                         repo.updateTask(task.id) { it.copy(status = DownloadStatus.MERGING, percent = 96) }
                         val m4aFile = File(workDir, "audio.m4a")
-                        try {
+                        outputFile = try {
                             MediaMuxerHelper.extractAudioToM4a(rawFile, m4aFile)
-                            outputFile = m4aFile
+                            m4aFile
                         } catch (_: Exception) {
-                            outputFile = rawFile
+                            rawFile
                         }
                         ext = "m4a"
                         mime = "audio/mp4"
