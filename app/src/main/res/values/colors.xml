@@ -1,0 +1,23 @@
+<resources>
+    <color name="dm_bg">#F6F7FB</color>
+    <color name="dm_surface">#FFFFFF</color>
+    <color name="dm_surface_muted">#F1F3F9</color>
+    <color name="dm_border">#E5E8F0</color>
+    <color name="dm_text">#111827</color>
+    <color name="dm_text_secondary">#4B5563</color>
+    <color name="dm_text_muted">#6B7280</color>
+
+    <color name="dm_accent">#4F46E5</color>
+    <color name="dm_accent_2">#2563EB</color>
+    <color name="dm_accent_soft">#EEF2FF</color>
+    <color name="dm_accent_text">#3730A3</color>
+
+    <color name="dm_success">#059669</color>
+    <color name="dm_success_soft">#ECFDF5</color>
+    <color name="dm_warning">#D97706</color>
+    <color name="dm_warning_soft">#FFFBEB</color>
+    <color name="dm_danger">#DC2626</color>
+    <color name="dm_danger_soft">#FEF2F2</color>
+    <color name="dm_white">#FFFFFF</color>
+    <color name="dm_scrim">#66000000</color>
+</resources>

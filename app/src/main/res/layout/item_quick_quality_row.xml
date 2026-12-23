@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/quickRowRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="11dp">
+
+    <ImageView
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:contentDescription="Video"
+        android:src="@drawable/ic_video_library"
+        android:tint="#E5E7EB" />
+
+    <TextView
+        android:id="@+id/tvQuickRowLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="MP4"
+        android:textColor="#FFFFFF"
+        android:textSize="14.5sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvQuickRowBest"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:background="@drawable/bg_pill_accent"
+        android:paddingHorizontal="5dp"
+        android:paddingVertical="1dp"
+        android:text="BEST"
+        android:textColor="#FFFFFF"
+        android:textSize="9sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvQuickRowSub"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#9CA3AF"
+        android:textSize="11.5sp" />
+
+    <TextView
+        android:id="@+id/tvQuickRowSize"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="10dp"
+        android:textColor="#9CA3AF"
+        android:textSize="12sp" />
+
+    <FrameLayout
+        android:id="@+id/quickRowRadio"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:background="@drawable/bg_radio_unchecked">
+
+        <ImageView
+            android:id="@+id/ivQuickRowCheck"
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_gravity="center"
+            android:contentDescription="Selected"
+            android:src="@drawable/ic_check"
+            android:visibility="gone" />
+    </FrameLayout>
+
+</LinearLayout>

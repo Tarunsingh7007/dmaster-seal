@@ -1,0 +1,18 @@
+<resources>
+    <style name="Theme.Dmaster" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dm_accent</item>
+        <item name="colorSecondary">@color/dm_accent_2</item>
+        <item name="android:windowBackground">@color/dm_bg</item>
+        <item name="android:statusBarColor">@color/dm_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.Dmaster.Translucent" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

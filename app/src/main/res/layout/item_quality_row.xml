@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/qualityRowRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="4dp"
+    android:background="@drawable/bg_pill_muted"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="9dp"
+    android:paddingVertical="6dp">
+
+    <TextView
+        android:id="@+id/tvQualityLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="46dp"
+        android:text="1080p"
+        android:textColor="@color/dm_text"
+        android:textSize="12.5sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvBestTag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/bg_pill_accent"
+        android:paddingHorizontal="5dp"
+        android:paddingVertical="1dp"
+        android:text="BEST"
+        android:textColor="@color/dm_white"
+        android:textSize="9sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvQualitySub"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/dm_text_muted"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/btnDownloadQuality"
+        android:layout_width="wrap_content"
+        android:layout_height="28dp"
+        android:background="@drawable/bg_btn_primary"
+        android:gravity="center"
+        android:paddingHorizontal="11dp"
+        android:text="Download"
+        android:textColor="@color/dm_white"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+</LinearLayout>

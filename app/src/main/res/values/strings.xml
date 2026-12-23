@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Dmaster</string>
+    <string name="browser_title">Dmaster Browser</string>
+    <string name="accessibility_desc">Shows the hovering Dmaster logo automatically when Instagram is open so you can download videos quickly. Dmaster does not read private messages or passwords.</string>
+    <string name="notif_channel_overlay">Floating Dmaster Logo</string>
+    <string name="notif_channel_downloads">Video Downloads</string>
+    <string name="overlay_notif_title">Dmaster Logo is active</string>
+    <string name="overlay_notif_text">Hovering over Instagram • Tap to open or download</string>
+    <string name="overlay_notif_one_tap">One-Tap Highest Quality is ON</string>
+    <string name="action_stop_overlay">Hide</string>
+</resources>
